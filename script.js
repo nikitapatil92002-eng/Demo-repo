@@ -43,3 +43,8 @@ taskList.addEventListener("click", function(event) {
 });
 
 updateCount();
+function showWelcomeMessage() {
+    console.log("Welcome to Employee Task Manager 2.0!");
+}
+
+showWelcomeMessage();

@@ -85,3 +85,19 @@ li {
     margin-top: 20px;
     font-weight: bold;
 }
+.welcome-message {
+    background: #dbeafe;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+}
+
+.welcome-message h3 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.welcome-message p {
+    color: #475569;
+}
